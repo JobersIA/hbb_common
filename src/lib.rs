@@ -39,6 +39,8 @@ pub use tokio_socks;
 pub use tokio_socks::IntoTargetAddr;
 pub use tokio_socks::TargetAddr;
 pub mod password_security;
+// JobDesk 1.0.23: traido de hbb_common de RustDesk (throttled_log!), lo usan los arreglos portados.
+pub mod log_throttle;
 pub use chrono;
 pub use directories_next;
 pub use libc;
