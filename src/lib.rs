@@ -23,6 +23,8 @@ pub mod tcp;
 pub mod udp;
 pub use env_logger;
 pub use log;
+// JobDesk 1.0.23: lo usa src/clipboard.rs (limite de descompresion, RustDesk #17760).
+pub use zstd;
 pub mod bytes_codec;
 pub use anyhow::{self, bail};
 pub use futures_util;
